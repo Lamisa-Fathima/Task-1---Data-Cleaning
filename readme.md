@@ -65,3 +65,24 @@ Run the Python program:
 ### 8. Conclusion
 This project helped me understand the importance of data cleaning and preprocessing in Machine Learning. I learned how to handle missing values, encode categorical variables, standardize numerical features and detect outliers.
 
+## Project Screenshots
+
+## Project Screenshots
+
+### 1. Python Code
+![Python Code](<Screenshots/Screenshot -01.png>)
+
+### 2. Execution Output
+![Execution Output](<Screenshots/Screenshot -02.png>)
+
+### 3. Data Cleaning Process
+![Data Cleaning Process](<Screenshots/Screenshot -03.png>)
+
+### 4. Final Output
+![Final Output](<Screenshots/Screenshot -04.png>)
+
+### 5. Outliers Before Removal
+![Outliers Before Removal](<Screenshots/Outliers before removal.png>)
+
+### 6. Outliers After Removal
+![Outliers After Removal](<Screenshots/Outliers after removal.png>)
